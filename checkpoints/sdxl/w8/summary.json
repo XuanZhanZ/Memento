@@ -1,0 +1,35 @@
+{
+  "completed_samples": 200,
+  "updates": 3800,
+  "updates_per_step": [
+    0,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "control_only": false,
+  "base_weights_frozen": true,
+  "beta_shape": [
+    20,
+    70,
+    2,
+    4,
+    4
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "repository": "https://github.com/mit-han-lab/distrifuser",
+  "commit": "8aebdd6d0db87884ba03dc596c98d28f3f38a1a3",
+  "archive_sha256": "46386e8f5d89f6fc1bc93324156e52089d8c9d4173120a27882e5b679a2031b6",
+  "files": {
+    "distrifuser/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "distrifuser/__version__.py": "5b121d4d202f479854c0dee34184145bbc89956300a0133ba07195b484a7a74e",
+    "distrifuser/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "distrifuser/models/base_model.py": "2bcc3f6a27c7dcfe98754c8f84bb8bbb8536bf83b9245f8938636d8d1aec831f",
+    "distrifuser/models/distri_sdxl_unet_pp.py": "063f5b157412fc73064e6f202b630bd817423e7b58c219888e3292d5f744b451",
+    "distrifuser/models/distri_sdxl_unet_tp.py": "b40d346ac81a5dbf863dc35e0db5df556a55942032df8cdc48b8c6013674cd2d",
+    "distrifuser/models/naive_patch_sdxl.py": "bb78466381dcdff0edf901cc29986d7724240127e295bb2277ee1f05d0a873c5",
+    "distrifuser/modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "distrifuser/modules/base_module.py": "8edc2fb64f924fd1a96c2f3fa901e032deda89ae55b06f6589d271bbac4f15af",
+    "distrifuser/modules/pp/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "distrifuser/modules/pp/attn.py": "96ba76d811ed5ca38096c44c3995a1440d322e3aadbd627a68ca7b2fc1fbfe9d",
+    "distrifuser/modules/pp/conv2d.py": "e92145ecbb9917a961b35cc00830734e91ed747252991520a1c7c08d0777598a",
+    "distrifuser/modules/pp/groupnorm.py": "438b0c50f90a683055dc1b0d47cdd0fd74b72332581c4d60ec804f2231dd2459",
+    "distrifuser/modules/tp/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "distrifuser/modules/tp/attention.py": "bcdf389de15d56c7053260bad0ceabe62c0c55af6421a57657ac5a394bd9448e",
+    "distrifuser/modules/tp/conv2d.py": "d99a8b6c9923b0cfe91242cf4d74ef6d4e4a269a1ec2c1b9601551ac09277799",
+    "distrifuser/modules/tp/feed_forward.py": "4034153748a8d6c309b7015385917f8349f963cb9bda93fa83410f35d64125f0",
+    "distrifuser/modules/tp/resnet.py": "324ea398bd65e2aefdb1c802861a26e50c72539ecf6cde1f3181708a1976e125",
+    "distrifuser/pipelines.py": "af81d9c4a2849a894681fa27b161e0413797b7fbc46bc9b0a428770d5e3e15e0",
+    "distrifuser/utils.py": "fb775584ad3c196cf978edb73040cd8bb0b2266f6ced419d70b6c926e9ef183e"
+  }
+}

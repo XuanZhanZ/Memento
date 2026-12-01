@@ -1,0 +1,8 @@
+# Install the appropriate CUDA PyTorch wheel first.
+torch==2.6.0
+diffusers==0.35.2
+transformers==4.44.2
+accelerate==1.3.0
+pillow==11.1.0
+numpy==2.1.3
+safetensors>=0.4.5

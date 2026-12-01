@@ -1,0 +1,16 @@
+# Install the CUDA PyTorch and matching torchvision builds first.
+# xDiT 0.4.4 is included under third_party/xdit and imported by run.py.
+torch==2.6.0
+torchvision==0.21.0
+diffusers==0.35.2
+transformers==4.51.3
+accelerate==1.6.0
+safetensors>=0.5.3
+sentencepiece
+beautifulsoup4
+distvae
+yunchang>=0.6.0
+einops
+numpy
+pillow
+packaging

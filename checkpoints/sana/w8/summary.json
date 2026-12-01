@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "world": 8,
+  "mode": "train",
+  "samples": 200,
+  "updates": 3800,
+  "base_weights_frozen": true,
+  "beta_shape": [
+    20,
+    20,
+    2,
+    4,
+    4
+  ],
+  "lambda_beta": 0.0001,
+  "nonzero_data_gradient_verified": false
+}
